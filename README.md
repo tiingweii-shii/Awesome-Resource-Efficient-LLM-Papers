@@ -26,9 +26,10 @@ This is the GitHub repo for our survey paper [Beyond Efficiency: A Systematic Su
       - [Importance Sampling](#importance-sampling)
       - [Data Augmentation](#data-augmentation)
       - [Training Objective](#training-objective)
-  - [LLM Fine-Tuning](#llm-fine-tuning)
-    - [Parameter-Efficient Fine-Tuning](#parameter-efficient-fine-tuning)
-    - [Full-Parameter Fine-Tuning](#full-parameter-fine-tuning)
+  - [LLM Post-Training](#llm-post-training)
+    - [Supervised Fine-Tuning (SFT)](#supervised-fine-tuning-sft)
+    - [Reinforcement Learning (RL)](#reinforcement-learning-rl)
+    - [On-Policy Distillation (OPD)](#on-policy-distillation-opd)
   - [LLM Inference](#llm-inference)
     - [Model Compression](#model-compression)
       - [Pruning](#pruning)
@@ -155,33 +156,52 @@ This is the GitHub repo for our survey paper [Beyond Efficiency: A Systematic Su
 | 2019 | Masked language modeling | [MASS: Masked Sequence to Sequence Pre-training for Language Generation](https://arxiv.org/abs/1905.02450) | ICML | 
 
 <!-------------------------------------------------------------------------------------->
- ## LLM Fine-Tuning
- ### Parameter-Efficient Fine-Tuning
- |  Date  |       Keywords     | Paper    | Venue |
-| :---------: | :------------: | :-----------------------------------------:| :---------: |
+<a id="llm-fine-tuning"></a>
+
+ ## LLM Post-Training
+
+<a id="parameter-efficient-fine-tuning"></a>
+<a id="full-parameter-fine-tuning"></a>
+
+ ### Supervised Fine-Tuning (SFT)
+
+This table covers supervised adaptation and related fine-tuning methods. Several studies also address other objectives, including continued pretraining in PMC-LLaMA and contrastive unlearning in the gradient-partitioning study.
+
+| Date | Keywords | Paper | Venue |
+| :--- | :--- | :--- | :--- |
+| 2025 | Full-parameter fine-tuning  | [BAdam: A Memory Efficient Full Parameter Optimization Method for Large Language Models](https://proceedings.neurips.cc/paper_files/paper/2024/file/2c570b0f9938c7a58a612e5b00af9cc0-Paper-Conference.pdf) | NeurIPS |
 | 2024 | LoRA-based fine-tuning  | [Dlora: Distributed parameter-efficient fine-tuning solution for large language model](https://arxiv.org/abs/2404.05182) | Arxiv |
 | 2024 | LoRA-based fine-tuning  | [SplitLoRA: A Split Parameter-Efficient Fine-Tuning Framework for Large Language Models](https://arxiv.org/abs/2407.00952) | Arxiv |
 | 2024 | LoRA-based fine-tuning  | [Data-efficient Fine-tuning for LLM-based Recommendation](https://dl.acm.org/doi/abs/10.1145/3626772.3657807?casa_token=SPJzfyIxBI0AAAAA:dTVQKaLu0sxjsUsqPhPeNRseYC-o5Ucn5nngrchtLA4KA6FMjaZJ_q95K1b0NBTfMbO7o5CWxgjf) | SIGIR |
 | 2024 | LoRA-based fine-tuning  | [MEFT: Memory-Efficient Fine-Tuning through Sparse Adapter](https://arxiv.org/html/2406.04984v1) | ACL |
+| 2024 | Full-parameter fine-tuning  | [Hift: A hierarchical full parameter fine-tuning strategy](https://arxiv.org/abs/2401.15207) | Arxiv |
+| 2024 | Study of full-parameter fine-tuning optimizations  | [A Study of Optimizations for Fine-tuning Large Language Models](https://arxiv.org/abs/2406.02290) | Arxiv |
 | 2023 | LoRA-based fine-tuning  | [DyLoRA: Parameter-Efficient Tuning of Pretrained Models using Dynamic Search-Free Low Rank Adaptation](https://aclanthology.org/2023.eacl-main.239/) | EACL |
+| 2023 | Comparative study betweeen full-parameter and LoRA-base fine-tuning | [A Comparative Study between Full-Parameter and LoRA-based Fine-Tuning on Chinese Instruction Data for Instruction Following Large Language Model](https://arxiv.org/abs/2304.08109) | Arxiv |
+| 2023 | Comparative study betweeen full-parameter and parameter-efficient fine-tuning | [Comparison between parameter-efficient techniques and full fine-tuning: A case study on multilingual news article classification](https://arxiv.org/abs/2308.07282) | Arxiv |
+| 2023 | Full-parameter fine-tuning with limited resources | [Full Parameter Fine-tuning for Large Language Models with Limited Resources](https://arxiv.org/abs/2306.09782) | Arxiv |
+| 2023 | Memory-efficient fine-tuning | [Fine-Tuning Language Models with Just Forward Passes](https://arxiv.org/abs/2305.17333) | NeurIPS |
+| 2023 | Full-parameter fine-tuning for medicine applications | [PMC-LLaMA: Towards Building Open-source Language Models for Medicine](https://arxiv.org/abs/2304.14454) | Arxiv |
 | 2022 | Masking-based fine-tuning | [Fine-Tuning Pre-Trained Language Models Effectively by Optimizing Subnetworks Adaptively](https://openreview.net/pdf?id=-r6-WNKfyhW) | NeurIPS |
+| 2022 | Drawback of full-parameter fine-tuning | [Fine-Tuning can Distort Pretrained Features and Underperform Out-of-Distribution](https://openreview.net/forum?id=UYneFzXSJWh) | ICLR |
 | 2021 | Masking-based fine-tuning | [BitFit: Simple Parameter-efficient Fine-tuning for Transformer-based Masked Language-models](https://arxiv.org/abs/2106.10199) | ACL |
 | 2021 | Masking-based fine-tuning | [Raise a Child in Large Language Model: Towards Effective and Generalizable Fine-tuning](https://arxiv.org/abs/2109.05687) | EMNLP |
 | 2021 | Masking-based fine-tuning | [Unlearning Bias in Language Models by Partitioning Gradients](https://aclanthology.org/2023.findings-acl.375.pdf) | ACL |
 | 2019 | Masking-based fine-tuning | [SMART: Robust and Efficient Fine-Tuning for Pre-trained Natural Language Models through Principled Regularized Optimization](https://arxiv.org/abs/1911.03437) | ACL |
 
- ### Full-Parameter Fine-Tuning
- |  Date  |       Keywords     | Paper    | Venue |
-| :---------: | :------------: | :-----------------------------------------:| :---------: |
-| 2025 | Full-parameter fine-tuning  | [BAdam: A Memory Efficient Full Parameter Optimization Method for Large Language Models](https://proceedings.neurips.cc/paper_files/paper/2024/file/2c570b0f9938c7a58a612e5b00af9cc0-Paper-Conference.pdf) | NeurIPS |
-| 2024 | Full-parameter fine-tuning  | [Hift: A hierarchical full parameter fine-tuning strategy](https://arxiv.org/abs/2401.15207) | Arxiv |
-| 2024 | Study of full-parameter fine-tuning optimizations  | [A Study of Optimizations for Fine-tuning Large Language Models](https://arxiv.org/abs/2406.02290) | Arxiv | 
-| 2023 | Comparative study betweeen full-parameter and LoRA-base fine-tuning | [A Comparative Study between Full-Parameter and LoRA-based Fine-Tuning on Chinese Instruction Data for Instruction Following Large Language Model](https://arxiv.org/abs/2304.08109) | Arxiv | 
-| 2023 | Comparative study betweeen full-parameter and parameter-efficient fine-tuning | [Comparison between parameter-efficient techniques and full fine-tuning: A case study on multilingual news article classification](https://arxiv.org/abs/2308.07282) | Arxiv |
-| 2023 | Full-parameter fine-tuning with limited resources | [Full Parameter Fine-tuning for Large Language Models with Limited Resources](https://arxiv.org/abs/2306.09782) | Arxiv |
-| 2023 | Memory-efficient fine-tuning | [Fine-Tuning Language Models with Just Forward Passes](https://arxiv.org/abs/2305.17333) | NeurIPS |
-| 2023 | Full-parameter fine-tuning for medicine applications | [PMC-LLaMA: Towards Building Open-source Language Models for Medicine](https://arxiv.org/abs/2304.14454) | Arxiv |
-| 2022 | Drawback of full-parameter fine-tuning | [Fine-Tuning can Distort Pretrained Features and Underperform Out-of-Distribution](https://openreview.net/forum?id=UYneFzXSJWh) | ICLR |
+ ### Reinforcement Learning (RL)
+
+| Date | Keywords | Paper | Venue |
+| :--- | :--- | :--- | :--- |
+| 2026 | Diversity-aware reward weighting | [MMR-GRPO: Accelerating GRPO-Style Training through Diversity-Aware Reward Reweighting](https://aclanthology.org/2026.findings-acl.467/) | ACL Findings |
+| 2026 | Rollout replay and asynchronous training | [SPIRE: Unifying Partial Rollouts, Replay, and Asynchrony in LLM Reinforcement Learning via Segment-wise Prefix Importance Sampling](https://aclanthology.org/2026.emnlp-main.1613/) | EMNLP |
+
+ ### On-Policy Distillation (OPD)
+
+| Date | Keywords | Paper | Venue |
+| :--- | :--- | :--- | :--- |
+| 2026 | Prefix distillation | [Fast and Effective On-Policy Distillation from Reasoning Prefixes](https://aclanthology.org/2026.findings-acl.1276/) | ACL Findings |
+| 2026 | Distillation to smaller agents | [On-Policy Distillation with Curriculum Turn-level Guidance for Multi-turn Agents](https://aclanthology.org/2026.emnlp-main.1424/) | EMNLP |
 
 <!-------------------------------------------------------------------------------------->
  ## LLM Inference
