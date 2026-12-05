@@ -29,6 +29,8 @@ This is the GitHub repo for our survey paper [Beyond Efficiency: A Systematic Su
   - [LLM Post-Training](#llm-post-training)
     - [Supervised Fine-Tuning (SFT)](#supervised-fine-tuning-sft)
     - [Reinforcement Learning (RL)](#reinforcement-learning-rl)
+      - [Online RL](#online-rl)
+      - [Offline RL](#offline-rl)
     - [On-Policy Distillation (OPD)](#on-policy-distillation-opd)
   - [LLM Inference](#llm-inference)
     - [Model Compression](#model-compression)
@@ -193,17 +195,37 @@ This table covers supervised adaptation and related fine-tuning methods. Several
 
  ### Reinforcement Learning (RL)
 
+ #### Online RL
+
+Online methods generate fresh responses with the evolving policy during training. They can also reuse earlier rollouts.
+
 | Date | Keywords | Paper | Venue |
 | :--- | :--- | :--- | :--- |
-| 2026 | Diversity-aware reward weighting | [MMR-GRPO: Accelerating GRPO-Style Training through Diversity-Aware Reward Reweighting](https://aclanthology.org/2026.findings-acl.467/) | ACL Findings |
-| 2026 | Rollout replay and asynchronous training | [SPIRE: Unifying Partial Rollouts, Replay, and Asynchrony in LLM Reinforcement Learning via Segment-wise Prefix Importance Sampling](https://aclanthology.org/2026.emnlp-main.1613/) | EMNLP |
+| 2026 | Policy gradient (GRPO) | [MMR-GRPO: Accelerating GRPO-Style Training through Diversity-Aware Reward Reweighting](https://aclanthology.org/2026.findings-acl.467/) | ACL Findings |
+| 2026 | Policy gradient (GRPO) | [SPIRE: Unifying Partial Rollouts, Replay, and Asynchrony in LLM Reinforcement Learning via Segment-wise Prefix Importance Sampling](https://aclanthology.org/2026.emnlp-main.1613/) | EMNLP |
+| 2025 | Policy gradient (GSPO) | [Group Sequence Policy Optimization](https://arxiv.org/abs/2507.18071) | arXiv |
+| 2025 | Policy gradient (GRPO) | [DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning](https://www.nature.com/articles/s41586-025-09422-z) | Nature |
+| 2024 | Policy gradient (GRPO) | [DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models](https://arxiv.org/abs/2402.03300) | arXiv |
+
+ #### Offline RL
+
+This table includes offline preference optimization, where the model learns from a fixed dataset of preferred and rejected responses.
+
+| Date | Keywords | Paper | Venue |
+| :--- | :--- | :--- | :--- |
+| 2024 | Preference optimization | [SimPO: Simple Preference Optimization with a Reference-Free Reward](https://proceedings.neurips.cc/paper_files/paper/2024/hash/e099c1c9699814af0be873a175361713-Abstract.html) | NeurIPS |
+| 2023 | Preference optimization | [Direct Preference Optimization: Your Language Model is Secretly a Reward Model](https://proceedings.neurips.cc/paper_files/paper/2023/hash/a85b405ed65c6477a4fe8302b5e06ce7-Abstract-Conference.html) | NeurIPS |
 
  ### On-Policy Distillation (OPD)
 
+The keywords distinguish who provides feedback on student-generated responses. In external-teacher distillation, a separate teacher model provides the targets. In self-distillation, the model supplies its own targets, for example by using a solution visible only in the teacher context.
+
 | Date | Keywords | Paper | Venue |
 | :--- | :--- | :--- | :--- |
-| 2026 | Prefix distillation | [Fast and Effective On-Policy Distillation from Reasoning Prefixes](https://aclanthology.org/2026.findings-acl.1276/) | ACL Findings |
-| 2026 | Distillation to smaller agents | [On-Policy Distillation with Curriculum Turn-level Guidance for Multi-turn Agents](https://aclanthology.org/2026.emnlp-main.1424/) | EMNLP |
+| 2026 | Self-distillation | [Self-Distilled Reasoner: On-Policy Self-Distillation for Large Language Models](https://proceedings.mlr.press/v306/zhao26be.html) | ICML |
+| 2026 | External-teacher distillation | [Fast and Effective On-Policy Distillation from Reasoning Prefixes](https://aclanthology.org/2026.findings-acl.1276/) | ACL Findings |
+| 2026 | External-teacher distillation | [On-Policy Distillation with Curriculum Turn-level Guidance for Multi-turn Agents](https://aclanthology.org/2026.emnlp-main.1424/) | EMNLP |
+| 2024 | External-teacher distillation | [On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes](https://proceedings.iclr.cc/paper_files/paper/2024/hash/5be69a584901a26c521c2b51e40a4c20-Abstract-Conference.html) | ICLR |
 
 <!-------------------------------------------------------------------------------------->
  ## LLM Inference
