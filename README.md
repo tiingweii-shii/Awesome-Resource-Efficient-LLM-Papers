@@ -17,7 +17,6 @@ This is the GitHub repo for our survey paper [Beyond Efficiency: A Systematic Su
   - [Table of Contents](#table-of-contents)
   - [LLM Architecture Design](#llm-architecture-design)
     - [Efficient Transformer Architecture](#efficient-transformer-architecture)
-      - [Looped Transformers](#looped-transformers)
     - [Non-transformer Architecture](#non-transformer-architecture)
   - [LLM Pre-Training](#llm-pre-training)
     - [Memory Efficiency](#memory-efficiency)
@@ -57,6 +56,8 @@ This is the GitHub repo for our survey paper [Beyond Efficiency: A Systematic Su
  ### Efficient Transformer Architecture
 |  Date  |       Keywords     | Paper    | Venue |
 | :---------: | :------------: | :-----------------------------------------:| :---------: |
+| 2026 | Looped Transformer | [LoopFormer: Elastic-Depth Looped Transformers for Latent Reasoning via Shortcut Modulation](https://openreview.net/pdf?id=RzYXb5YWBs) | ICLR |
+| 2026 | Looped Transformer | [LoopCoder: Scaling Code Intelligence via Looped Language Models](https://aclanthology.org/2026.findings-acl.796/) | ACL Findings |
 | 2025 | Approximate attention  | [S2-Attention: Hardware-Aware Context Sharding Among Attention Heads](https://arxiv.org/abs/2407.17678) | ArXiv |
 | 2025 | Hardware optimization  | [Explore Activation Sparsity in Recurrent LLMs for Energy-Efficient Neuromorphic Computing](https://arxiv.org/abs/2501.16337) | AICAS |
 | 2024 | Approximate attention  | [Simple linear attention language models balance the recall-throughput tradeoff](https://arxiv.org/abs/2402.18668) | ArXiv |
@@ -75,15 +76,6 @@ This is the GitHub repo for our survey paper [Beyond Efficiency: A Systematic Su
 | 2021 | Hardware optimization | [FasterTransformer: A Faster Transformer Framework](https://github.com/NVIDIA/FasterTransformer)| GitHub|
 | 2020 | Approximate attention | [Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention](https://arxiv.org/abs/2006.16236)| ICML |
 | 2019 | Approximate attention | [Reformer: The efficient transformer](https://openreview.net/forum?id=rkgNKkHtvB)  | ICLR |
-
- #### Looped Transformers
-
-Looped Transformers reuse the same block of layers across depth. Each additional pass adds computation while sharing the block’s parameters.
-
-| Date | Keywords | Paper | Venue |
-| :--- | :--- | :--- | :--- |
-| 2026 | Elastic depth | [LoopFormer: Elastic-Depth Looped Transformers for Latent Reasoning via Shortcut Modulation](https://openreview.net/pdf?id=RzYXb5YWBs) | ICLR |
-| 2026 | Recurrent depth for code generation | [LoopCoder: Scaling Code Intelligence via Looped Language Models](https://aclanthology.org/2026.findings-acl.796/) | ACL Findings |
 
  ### Non-transformer Architecture
 |  Date  |       Keywords     | Paper    | Venue |
