@@ -211,6 +211,8 @@ These methods change how the policy learns to reduce training cost or improve pe
 
 | Date | Keywords | Paper | Venue |
 | :--- | :--- | :--- | :--- |
+| 2026 | Adaptive sampling | [Resource-Efficient Reinforcement for Reasoning Large Language Models via Dynamic One-Shot Policy Refinement](https://proceedings.mlr.press/v306/zhang26gc.html) | ICML |
+| 2026 | Experience replay | [Rollout-Level Advantage-Prioritized Experience Replay for GRPO](https://aclanthology.org/2026.findings-emnlp.2331/) | EMNLP Findings |
 | 2026 | Sample reweighting | [MMR-GRPO: Accelerating GRPO-Style Training through Diversity-Aware Reward Reweighting](https://aclanthology.org/2026.findings-acl.467/) | ACL Findings |
 | 2026 | Experience replay | [SPIRE: Unifying Partial Rollouts, Replay, and Asynchrony in LLM Reinforcement Learning via Segment-wise Prefix Importance Sampling](https://aclanthology.org/2026.emnlp-main.1613/) | EMNLP |
 | 2025 | Importance sampling | [Group Sequence Policy Optimization](https://arxiv.org/abs/2507.18071) | arXiv |
@@ -237,6 +239,8 @@ The keywords distinguish who provides feedback on student-generated responses. I
  #### Pruning
 |  Date  |       Keywords     | Paper    | Venue |
 | :---------: | :------------: | :-----------------------------------------:| :---------: |
+| 2026 | Structured Pruning | [TADP: Structured Pruning of Large Language Models via Temporal Activation Dynamics](https://aclanthology.org/2026.findings-emnlp.1837/) | EMNLP Findings |
+| 2026 | Pruning benchmarks | [Beyond FLOPs: Benchmarking Real Inference Acceleration of LLM Pruning under a GEMM-Centric Taxonomy](https://aclanthology.org/2026.emnlp-main.1371/) | EMNLP |
 | 2026 | Semi-structured Pruning | [Reservoir of Importance: Learning Semi-Structured Sparsity with Differentiable Subset Sampling](https://aclanthology.org/2026.emnlp-main.1212/) | EMNLP |
 | 2026 | Structured Pruning | [DarwinLM: Evolutionary Structured Pruning of Large Language Models](https://openreview.net/forum?id=LhsPiQYoe2) | COLM |
 | 2026 | Structured Pruning | [TELL-TALE: Task Efficient LLMs with Task Aware Layer Elimination](https://aclanthology.org/2026.findings-acl.1136/) | ACL Findings |
@@ -263,6 +267,8 @@ The keywords distinguish who provides feedback on student-generated responses. I
 
 |  Date  |       Keywords     | Paper    | Venue |
 | :---------: | :------------: | :-----------------------------------------:| :---------: |
+| 2026 | Mixed-precision Quantization | [Channel-Aware Mixed-Precision Quantization for Efficient Long-Context Inference](https://proceedings.iclr.cc/paper_files/paper/2026/hash/55f5aa8d997a8071d0651e0009ec49a2-Abstract-Conference.html) | ICLR |
+| 2026 | Mixed-precision Quantization | [PM-KVQ: Progressive Mixed-precision KV Cache Quantization for Long-CoT LLMs](https://proceedings.iclr.cc/paper_files/paper/2026/hash/afb8caec018d3c8f6ef8b81fa52386fe-Abstract-Conference.html) | ICLR |
 | 2026 | Mixed-precision Quantization | [Scaling Laws for Mixed Quantization](https://aclanthology.org/2026.emnlp-main.142/) | EMNLP |
 | 2026 | Quantization-aware Training | [End-to-End On-Device Quantization-Aware Training for LLMs at Inference Cost](https://aclanthology.org/2026.findings-emnlp.28/) | EMNLP Findings |
 | 2026 | Post-training Quantization | [ADMM-Q: An Improved Hessian-based Weight Quantizer for Post-Training Quantization of Large Language Models](https://openreview.net/forum?id=pXd1ueLloD) | COLM |
