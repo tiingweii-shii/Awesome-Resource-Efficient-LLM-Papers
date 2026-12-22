@@ -58,6 +58,7 @@ This is the GitHub repo for our survey paper [Beyond Efficiency: A Systematic Su
  ### Efficient Transformer Architecture
 |  Date  |       Keywords     | Paper    | Venue |
 | :---------: | :------------: | :-----------------------------------------:| :---------: |
+| 2026 | Looped Transformer | [A Survey of Looped Transformers](https://doi.org/10.6084/m9.figshare.35397742) ([GitHub](https://github.com/Hoyant-Su/Looped-Transformers)) | Figshare |
 | 2026 | Looped Transformer | [LoopFormer: Elastic-Depth Looped Transformers for Latent Reasoning via Shortcut Modulation](https://openreview.net/pdf?id=RzYXb5YWBs) | ICLR |
 | 2026 | Looped Transformer | [LoopCoder: Scaling Code Intelligence via Looped Language Models](https://aclanthology.org/2026.findings-acl.796/) | ACL Findings |
 | 2025 | Approximate attention  | [S2-Attention: Hardware-Aware Context Sharding Among Attention Heads](https://arxiv.org/abs/2407.17678) | ArXiv |
@@ -211,6 +212,7 @@ These methods change how the policy learns to reduce training cost or improve pe
 
 | Date | Keywords | Paper | Venue |
 | :--- | :--- | :--- | :--- |
+| 2026 | Credit assignment | [Learning CLI Agents with Structured Action Credit under Selective Observation](https://arxiv.org/abs/2605.08013) ([Code](https://github.com/Hoyant-Su/Agentic-RL-A3)) | NeurIPS |
 | 2026 | Adaptive sampling | [Resource-Efficient Reinforcement for Reasoning Large Language Models via Dynamic One-Shot Policy Refinement](https://proceedings.mlr.press/v306/zhang26gc.html) | ICML |
 | 2026 | Experience replay | [Rollout-Level Advantage-Prioritized Experience Replay for GRPO](https://aclanthology.org/2026.findings-emnlp.2331/) | EMNLP Findings |
 | 2026 | Sample reweighting | [MMR-GRPO: Accelerating GRPO-Style Training through Diversity-Aware Reward Reweighting](https://aclanthology.org/2026.findings-acl.467/) | ACL Findings |
@@ -327,6 +329,7 @@ The keywords distinguish who provides feedback on student-generated responses. I
  ### Deployment optimization
 |  Date  |       Keywords     | Paper    | Venue |
 | :---------: | :------------: | :-----------------------------------------:| :---------: |
+| 2026 | Speculative decoding | [Native Draft Architectures for Speculative Decoding in the Coding Era](https://arxiv.org/abs/2612.05048) ([Code](https://github.com/Hoyant-Su/Spancast)) | arXiv |
 | 2026 | Collaborative inference | [Micro Language Models Enable Instant Responses](https://aclanthology.org/2026.emnlp-main.141/) | EMNLP |
 | 2026 | Collaborative inference | [Tandem: Riding Together with Large and Small Language Models for Efficient Reasoning](https://aclanthology.org/2026.findings-acl.2098/) | ACL Findings |
 | 2026 | Adapter serving | [ExpertWeave: Efficiently Serving Expert-Specialized Fine-Tuned Adapters at Scale](https://openreview.net/forum?id=2S5aOnd10q) | COLM |
