@@ -215,6 +215,7 @@ These methods change how the policy learns to reduce training cost or improve pe
 | 2026 | Experience replay | [Rollout-Level Advantage-Prioritized Experience Replay for GRPO](https://aclanthology.org/2026.findings-emnlp.2331/) | EMNLP Findings |
 | 2026 | Sample reweighting | [MMR-GRPO: Accelerating GRPO-Style Training through Diversity-Aware Reward Reweighting](https://aclanthology.org/2026.findings-acl.467/) | ACL Findings |
 | 2026 | Experience replay | [SPIRE: Unifying Partial Rollouts, Replay, and Asynchrony in LLM Reinforcement Learning via Segment-wise Prefix Importance Sampling](https://aclanthology.org/2026.emnlp-main.1613/) | EMNLP |
+| 2026 | Advantage estimation | [Tail-Likelihood Reinforcement Learning](https://arxiv.org/abs/2609.02987) ([Code](https://github.com/Zanette-Labs/TailRL)) | arXiv |
 | 2025 | Importance sampling | [Group Sequence Policy Optimization](https://arxiv.org/abs/2507.18071) | arXiv |
 | 2024 | Advantage estimation | [DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models](https://arxiv.org/abs/2402.03300) | arXiv |
 | 2024 | Preference optimization | [SimPO: Simple Preference Optimization with a Reference-Free Reward](https://proceedings.neurips.cc/paper_files/paper/2024/hash/e099c1c9699814af0be873a175361713-Abstract.html) | NeurIPS |
